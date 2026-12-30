@@ -1,6 +1,7 @@
 export const ASSET_MANIFEST = {
   BASE_PATH: 'assets/',
 
+  // test
   TERRAIN: {
     plain: ['plain00.png', 'plain01.png', 'plain02.png'],
     hill: ['hill00.png', 'hill01.png', 'hill02.png'],
