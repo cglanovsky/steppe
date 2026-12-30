@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Steppe Nomad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <div id="viewport">
+      <canvas id="gameCanvas"></canvas>
+      <div id="unitLayer" aria-hidden="true"></div>
+      <div id="labelLayer" aria-hidden="true"></div>
+    </div>
+
+    <header id="topHud">
+      <div id="brand">Steppe Nomad</div>
+      <div id="hudStats">
+        <span class="stat">Turn <strong id="statTurn">1</strong></span>
+        <span class="stat">Wealth <strong id="statWealth">0</strong></span>
+        <span class="stat">Herd <strong id="statHerd">0</strong></span>
+        <span class="stat" id="statCursor">Tile --,--</span>
+      </div>
+      <div id="hudActions">
+        <button type="button" id="btnZoomOut" title="Zoom Out">-</button>
+        <button type="button" id="btnZoomReset" title="Reset Zoom">100%</button>
+        <button type="button" id="btnZoomIn" title="Zoom In">+</button>
+        <button type="button" id="btnSaveLoad">Save / Load</button>
+        <button type="button" id="btnEndTurn" class="primary">End Turn</button>
+      </div>
+    </header>
+
+    <aside id="debugPanel" hidden></aside>
+
+    <div id="minimapWrap" hidden>
+      <canvas id="minimapCanvas" width="160" height="160"></canvas>
+    </div>
+
+    <section id="selectionPanel" hidden></section>
+
+    <div id="tooltip" hidden></div>
+
+    <div id="modalOverlay" hidden>
+      <div id="modalCard" role="dialog" aria-modal="true"></div>
+    </div>
+
+    <div id="toastContainer" aria-live="polite"></div>
+
+    <div id="loadingOverlay">
+      <div class="loadingBox">
+        <h1>Steppe Nomad</h1>
+        <p id="loadingStatus">Preparing map...</p>
+        <div class="loadingTrack">
+          <div id="loadingBar"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
