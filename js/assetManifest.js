@@ -3,11 +3,11 @@ export const ASSET_MANIFEST = {
 
   TERRAIN: {
     plain: ['plain00.png', 'plain01.png', 'plain02.png'],
-    hill: ['hill00.png'], ['hill01.png'], ['hill02.png'],
+    hill: ['hill00.png', 'hill01.png', 'hill02.png'],
     mountain: ['mountain00.png'],
     fenced: ['fenced00.png'],
     walled: ['walled00.png'],
-    water: ['water00.png'], ['water01.png'],
+    water: ['water00.png', 'water01.png'],
     homestead: ['homestead00.png'],
     village: ['village00.png'],
     town: ['town00.png'],
